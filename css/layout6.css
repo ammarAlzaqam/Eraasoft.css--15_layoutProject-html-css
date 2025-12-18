@@ -1,0 +1,81 @@
+@import url(./global.css);
+
+#header {
+  width: 100%;
+  height: 9%;
+  background: #d3d3d3;
+}
+
+main {
+  width: 100%;
+  height: 40%;
+  background: #d3d3d3;
+}
+
+#center1 {
+  width: 100%;
+  height: 23%;
+  display: flex;
+  justify-content: space-between;
+}
+
+#center1 #left {
+  width: 69%;
+  height: 100%;
+  background-color: #d3d3d3;
+}
+
+#center1 #right {
+  width: 29.5%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#center1 #right #up {
+  width: 100%;
+  height: 45%;
+  display: flex;
+  justify-content: space-between;
+}
+
+#center1 #right #down {
+  width: 100%;
+  height: 45%;
+  display: flex;
+  justify-content: space-between;
+}
+
+#center1 #right #up #start,
+#center1 #right #down #start {
+  width: 21%;
+  height: 100%;
+  background: #d3d3d3;
+}
+
+#center1 #right #up #mid,
+#center1 #right #down #mid {
+  width: 48%;
+  height: 100%;
+  background: #d3d3d3;
+}
+
+#center1 #right #up #end,
+#center1 #right #down #end {
+  width: 21%;
+  height: 100%;
+  background: #d3d3d3;
+}
+
+#center2 {
+  width: 100%;
+  height: 13%;
+  background: #d3d3d3;
+}
+
+footer {
+  width: 100%;
+  height: 4%;
+  background: #d3d3d3;
+}

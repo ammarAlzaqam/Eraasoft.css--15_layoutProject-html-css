@@ -1,0 +1,74 @@
+@import url(./global.css);
+
+#header {
+  width: 100%;
+  height: 9%;
+  background-color: #d3d3d3;
+}
+
+.container {
+  width: 100%;
+  height: 88%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.container #content {
+  width: 100%;
+  height: 78%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.container #content main {
+  width: 69%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.container #content main #up {
+  width: 100%;
+  height: 18%;
+  background-color: #d3d3d3;
+}
+
+.container #content main #mid {
+  width: 100%;
+  height: 65%;
+  background-color: #d3d3d3;
+}
+
+.container #content main #down {
+  width: 25%;
+  height: 9%;
+  background-color: #d3d3d3;
+}
+
+.container #content aside {
+  width: 29.5%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.container #content aside #up {
+  width: 100%;
+  height: 65%;
+  background-color: #d3d3d3;
+}
+
+.container #content aside #down {
+  width: 100%;
+  height: 27%;
+  background-color: #d3d3d3;
+}
+
+.container footer {
+  width: 100%;
+  height: 19%;
+  background-color: #d3d3d3;
+}

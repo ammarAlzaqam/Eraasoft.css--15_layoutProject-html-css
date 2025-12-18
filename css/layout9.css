@@ -1,0 +1,52 @@
+@import url(./global.css);
+
+#header {
+  width: 100%;
+  height: 9%;
+  background-color: #d3d3d3;
+}
+
+.container {
+  width: 100%;
+  height: 88%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#hero {
+  width: 100%;
+  height: 33%;
+  background-color: #d3d3d3;
+}
+
+main {
+  width: 100%;
+  height: 48%;
+  display: flex;
+  justify-content: space-between;
+}
+
+main #left {
+  width: 30%;
+  height: 100%;
+  background-color: #d3d3d3;
+}
+
+main #mid {
+  width: 37%;
+  height: 100%;
+  background-color: #d3d3d3;
+}
+
+main #right {
+  width: 30%;
+  height: 100%;
+  background-color: #d3d3d3;
+}
+
+footer {
+  width: 100%;
+  height: 13%;
+  background-color: #d3d3d3;
+}

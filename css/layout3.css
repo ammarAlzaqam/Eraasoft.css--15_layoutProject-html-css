@@ -1,0 +1,75 @@
+@import url(./global.css);
+
+#upper {
+  width: 100%;
+  height: 13%;
+  background: #d3d3d3;
+}
+
+main {
+  width: 100%;
+  height: 77%;
+  display: flex;
+  justify-content: space-between;
+}
+
+main #left {
+  width: 9%;
+  height: 80%;
+  background: #d3d3d3;
+}
+
+main #between {
+  width: 78%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+main #between #narrow {
+  width: 9%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+main #between #wide {
+  width: 88%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+main #between .pice {
+  width: 100%;
+  height: 11%;
+  background: #d3d3d3;
+}
+
+main #right {
+  width: 9%;
+  height: 70%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+main #right #up {
+  width: 100%;
+  height: 37%;
+  background: #d3d3d3;
+}
+
+main #right #down {
+  width: 100%;
+  height: 59%;
+  background: #d3d3d3;
+}
+
+footer {
+  width: 100%;
+  height: 5%;
+  background: #d3d3d3;
+}
